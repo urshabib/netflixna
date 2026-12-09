@@ -16,14 +16,6 @@
     "last_claimed_at": "2026-12-08T20:31:59.105Z"
   },
   {
-    "username": "shadychtioui",
-    "password_hash": "shadychtioui",
-    "is_admin": false,
-    "links_claimed": 226,
-    "has_limit": false,
-    "last_claimed_at": "2026-12-07T19:24:45.315Z"
-  },
-  {
     "username": "rahmamahjoub",
     "password_hash": "rahmamahjoub",
     "is_admin": false,
