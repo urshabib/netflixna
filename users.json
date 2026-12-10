@@ -154,9 +154,9 @@
     "username": "hasan",
     "password_hash": "123",
     "is_admin": false,
-    "links_claimed": 56,
+    "links_claimed": 57,
     "has_limit": false,
-    "last_claimed_at": "2026-11-14T13:39:40.082Z"
+    "last_claimed_at": "2026-12-10T04:53:35.674Z"
   },
   {
     "username": "Mrabet",
