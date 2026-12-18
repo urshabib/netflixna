@@ -178,9 +178,9 @@
     "username": "haitham",
     "password_hash": "123",
     "is_admin": false,
-    "links_claimed": 42,
+    "links_claimed": 43,
     "has_limit": false,
-    "last_claimed_at": "2026-12-18T11:02:15.263Z"
+    "last_claimed_at": "2026-12-18T11:06:07.174Z"
   },
   {
     "username": "Omarmarzouki",
