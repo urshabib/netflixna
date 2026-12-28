@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: fedebeans@hotmail.it
+– Verified: false
+– Profile: Federico
+– Plan: Premium
+– Next billing: 2 gennaio 2027
+– Extra members: false
+– Country: IT
+– Payments: 1 | CC (VISA 0244)
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/browse/genre	TRUE	1800994330	dsca	true
+.netflix.com	TRUE	/it/browse/genre	TRUE	1800994330	dsca	true
+.netflix.com	TRUE	/	TRUE	1800567775	dsca	true
+.netflix.com	TRUE	/it/title	TRUE	1801531564	dsca	true
+.netflix.com	TRUE	/title	TRUE	1801531565	dsca	true
+.netflix.com	TRUE	/	TRUE	1816763386	NetflixId	ct%3DBgjHlOvcAxK2AxXLbI97AvFY7j7VbygSbw6HiZDdWQegm_wC_r82i1UiSeYEQYZMffEE8w3WkuuiNCEnRLO2CZwvp1Utr8GnJEnc_42ukEkuaIezxwVJWic-TMgCfZ6blnngi5Pz0LBCPVFKZ8OhMU_z2hJrO_H9zfj5O_E0fbbxJz00_DF8KfvByJ7Oc08Ant1eKyJ83XsMVYDJvNvk4Kki6nV7J_FeSPVyCtBHeBo3Xmrx8SfqvdIvwZ7SmApYunzsv4gfISdfNOSSXGNcDFHAJPeN5w9dQd_9HzwRzysZ4n9ZT8U4mS5jJbarV5W1Fw_STNu6MP17qVIWzadcBuvJnnutSIK3sw8LUfFGtBI5UnKeYk0QhuVCiOwDTaJFr5e1-viJ-lQWdgdZGgE3w-IxZYcvOpZZuzg3VMHExmInIWD3NmM3KQYNuuvSeq9tF4BqgH8lw-Qf9YIITFzgzzSL9DUqwT4p-6c1MBpkv9G5pdSAHTBLnxLCZUN1DKyZdoPUgLRDDlgg07qsqzECHbuv5zZ3l6fnE3TaZ15J3xDW5VUlccUy89uJKVn1doEakvAYSK7XUKFStTcBSijjQhgGIg4KDF3vV0vA6FiZFQ5UiA..%26ch%3DAQEAEAABABSaPZyOcRJWuk6_JIvHh4wQm4Jy0jh4TOc.%26v%3D3%26pg%3DVWWV3HWZGJCRTASLY2E7JD2VA4
+.netflix.com	TRUE	/	FALSE	1816763390	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Jul+28+2026+10%3A29%3A50+GMT%2B0200+(Ora+legale+dell%E2%80%99Europa+centrale)&version=202604.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=2cc5dca1-7f4f-4e77-ab8e-5cb8cba63c02&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=1&geolocation=IT%3B55&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1816763386	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQl8uyJqKPzs_zwo4AlIaezUNXgT_et3no.%26dt%3D1785227385218
+.netflix.com	TRUE	/	FALSE	1800994330	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
