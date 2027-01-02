@@ -218,8 +218,8 @@
     "username": "ranou",
     "password_hash": "123",
     "is_admin": false,
-    "links_claimed": 25,
+    "links_claimed": 26,
     "has_limit": false,
-    "last_claimed_at": "2027-01-02T13:30:00.572Z"
+    "last_claimed_at": "2027-01-02T13:30:23.975Z"
   }
 ]
